@@ -119,18 +119,6 @@ h1, h2, h3, h4, h5, h6 {
     letter-spacing: 0.5px;
 }
 
-.top-bar-social a {
-    color: #ffffff;
-    margin-left: 15px;
-    font-size: 13px;
-    opacity: 0.8;
-    transition: opacity 0.3s ease;
-}
-
-.top-bar-social a:hover {
-    opacity: 1;
-}
-
 /* ========================================
    Header
    ======================================== */
@@ -546,29 +534,6 @@ h1, h2, h3, h4, h5, h6 {
     color: #ffffff;
 }
 
-.footer-social {
-    display: flex;
-    gap: 15px;
-}
-
-.footer-social a {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 40px;
-    height: 40px;
-    border: 1px solid #636363;
-    border-radius: 50%;
-    color: #ffffff;
-    font-size: 16px;
-    transition: all 0.3s ease;
-}
-
-.footer-social a:hover {
-    background-color: #1e73be;
-    border-color: #1e73be;
-}
-
 .footer-bottom {
     border-top: 1px solid #3a3a3a;
     padding-top: 20px;
@@ -965,12 +930,8 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 @media (max-width: 768px) {
-    .top-bar-text {
-        display: none;
-    }
-
-    .top-bar-social {
-        margin: 0 auto;
+    .top-bar-content {
+        justify-content: center;
     }
 
     .mobile-menu-toggle {
@@ -1077,10 +1038,6 @@ h1, h2, h3, h4, h5, h6 {
     .footer-grid {
         grid-template-columns: 1fr;
         text-align: center;
-    }
-
-    .footer-social {
-        justify-content: center;
     }
 }
 
